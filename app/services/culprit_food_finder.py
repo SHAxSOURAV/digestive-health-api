@@ -20,7 +20,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from typing import Any, Optional
 
-from food_symptom_predictor import batch_nli_score
+from app.services.food_symptom_predictor import batch_nli_score
 
 log = logging.getLogger(__name__)
 

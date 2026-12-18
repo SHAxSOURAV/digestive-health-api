@@ -392,7 +392,7 @@ user_memory_store = UserMemoryStore()
 # Called inside POST /predict/food-symptom after predictions are made
 # ─────────────────────────────────────────────────────────────────────────────
 
-from food_symptom_predictor import SYMPTOM_WINDOWS
+from app.services.food_symptom_predictor import SYMPTOM_WINDOWS
 
 def auto_update_from_logs(
     user_id:      str,

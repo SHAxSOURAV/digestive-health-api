@@ -54,7 +54,7 @@ def init(claude_client, usda_client) -> None:
 # Shared imports from food_symptom_predictor
 # ─────────────────────────────────────────────────────────────────────────────
 
-from food_symptom_predictor import (
+from app.services.food_symptom_predictor import (
     group_composite_meals,
     _DIGESTION_WINDOWS_H,
     _DEFAULT_WINDOW_H,

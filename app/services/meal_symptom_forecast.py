@@ -20,7 +20,7 @@ from dataclasses import dataclass, field
 from typing import Optional
 
 # Reuse from food_symptom_predictor — NLI now uses Claude API (no extra cost)
-from food_symptom_predictor import (
+from app.services.food_symptom_predictor import (
     _build_premise,
     _build_hypothesis,
     _nli_score,

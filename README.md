@@ -308,6 +308,26 @@ Items marked ✅ are implemented in this codebase. Items marked ☐ are the back
 - ☐ Set `ENV=production` in deployment environment
 - ☐ Confirm `MOCK_MODE` is not set in production
 
+## Project Structure
+
+```text
+yugayu_ai/
+├── main.py                      # Backward-compatible entry point (uvicorn main:app)
+├── app/
+│   ├── main.py                  # FastAPI app, middleware, routes (25 routes)
+│   ├── db/database.py           # MongoDB persistence layer
+│   ├── core/text_context_parser.py
+│   ├── clients/                 # usda_client.py, scanner.py
+│   ├── scoring/                 # scorer, nutrition_scorer, food_tag_classifier, diet_symptom_risk
+│   └── services/                # culprit finder, recommender, predictors, memory, analysers
+├── tests/test_api.py            # Import, route-parity, auth, CORS & health tests (7/7)
+├── .github/workflows/ci.yml     # GitHub Actions CI
+├── Dockerfile / docker-compose.yml / Procfile
+├── requirements.txt / requirements-dev.txt
+├── .env.example / .gitignore / LICENSE
+└── README.md
+```
+
 ---
 
 ## Security, Testing & Docker

@@ -13,7 +13,7 @@ All CRUD functions are synchronous (Motor async version trivial to add).
 Connection is established once at import via MongoDBClient singleton.
 
 Usage:
-  from database import db
+  from app.db.database import db
   db.insert_food_log(...)
   db.get_food_logs(user_id, days=7)
 """
@@ -29,7 +29,7 @@ from pymongo import MongoClient, DESCENDING, ASCENDING
 from pymongo.collection import Collection
 from pymongo.errors import ConnectionFailure, DuplicateKeyError
 
-from user_symptom_memory import UserMemory, UserMemoryStore
+from app.services.user_symptom_memory import UserMemory, UserMemoryStore
 
 log = logging.getLogger(__name__)
 

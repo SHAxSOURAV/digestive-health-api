@@ -6,7 +6,7 @@ No ML model, no API key, no internet required.
 Works offline, handles unlimited requests, instant response.
 
 Usage (standalone):
-    from scorer import calculate_score, DigestiveInput
+    from app.scoring.scorer import calculate_score, DigestiveInput
     result = calculate_score(DigestiveInput(gender="Female", age=32, sleep_hours=6.0,
                                             weight_kg=65, foods=["Spicy","Dairy"],
                                             symptoms=["Bloating","Heartburn"]))

@@ -35,7 +35,7 @@ import logging
 import re
 from typing import Optional
 
-from text_context_parser import utc_now_iso
+from app.core.text_context_parser import utc_now_iso
 
 log = logging.getLogger(__name__)
 
