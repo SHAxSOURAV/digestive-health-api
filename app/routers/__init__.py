@@ -1,1 +1,1 @@
-"""yugayu_ai FastAPI routers."""
+"""digestive-health-api FastAPI routers."""

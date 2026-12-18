@@ -1,4 +1,4 @@
-"""FastAPI application entry point for Gut Health API (yugayu_ai)."""
+"""FastAPI application entry point for Digestive Health API (digestive-health-api)."""
 
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ _servers = (
 )
 
 app = FastAPI(
-    title="Gut Health API",
+    title="Digestive Health API",
     version="4.0.0",
     lifespan=lifespan,
     servers=_servers or None,

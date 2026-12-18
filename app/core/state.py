@@ -1,7 +1,7 @@
 """
 main.py
 ───────
-Gut Health API — 14 endpoints.
+Digestive Health API — 21 API endpoints.
 
 Startup: < 2 seconds (was 60 s). No model downloads. No RAM for ML weights.
 AI:      Claude API (claude-sonnet-4-6) via ANTHROPIC key from .env

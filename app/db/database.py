@@ -1,7 +1,7 @@
 """
 database.py
 ───────────
-MongoDB persistence layer for the Gut Health API.
+MongoDB persistence layer for the Digestive Health API.
 
 Collections:
   users            — user profiles and onboarding scores

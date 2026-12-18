@@ -1,4 +1,4 @@
-"""Smoke, route-parity, package-import, and security tests for yugayu_ai (MOCK_MODE=true)."""
+"""Smoke, route-parity, package-import, and security tests for digestive-health-api (MOCK_MODE=true)."""
 
 from __future__ import annotations
 

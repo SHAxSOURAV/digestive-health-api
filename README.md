@@ -1,4 +1,4 @@
-# Gut Health API
+# Digestive Health API
 
 A personalised digestive health scoring system built with FastAPI, Claude AI (Anthropic), USDA FoodData Central, and MongoDB.
 
@@ -311,7 +311,7 @@ Items marked ✅ are implemented in this codebase. Items marked ☐ are the back
 ## Project Structure
 
 ```text
-yugayu_ai/
+digestive-health-api/
 ├── main.py                      # Backward-compatible entry point (uvicorn main:app)
 ├── app/                         # Every Python file kept strictly <= 1,000 lines
 │   ├── main.py                  # Slim FastAPI entry point (72 lines)

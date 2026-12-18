@@ -1,1 +1,1 @@
-"""yugayu_ai app.scoring package."""
+"""digestive-health-api app.scoring package."""
