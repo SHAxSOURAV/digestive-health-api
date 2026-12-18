@@ -5,15 +5,16 @@ __pycache__/
 *.so
 .Python
 
-# ── Virtual Environments ─────────────────────────────────────────────────────
+# ── Virtual environments ─────────────────────────────────────────────────────
 .venv/
 venv/
 ENV/
 env/
+.conda/
 env.bak/
 venv.bak/
 
-# ── Packaging & Distribution ─────────────────────────────────────────────────
+# ── Packaging & distribution ─────────────────────────────────────────────────
 build/
 dist/
 downloads/
@@ -31,7 +32,7 @@ share/python-wheels/
 *.egg
 MANIFEST
 
-# ── Testing, Coverage & Profiling ────────────────────────────────────────────
+# ── Testing, coverage & linters ──────────────────────────────────────────────
 .coverage
 .coverage.*
 .cache
@@ -43,28 +44,39 @@ coverage.xml
 .pytest_cache/
 cover/
 htmlcov/
-
-# ── Linters, Typecheckers & Formatters ───────────────────────────────────────
 .mypy_cache/
 .pyre/
 .pytype/
 .ruff_cache/
 
-# ── Databases & Local storage ────────────────────────────────────────────────
+# ── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*-checkpoint.*
+
+# ── Databases & local storage ────────────────────────────────────────────────
 data/db/
 *.sqlite
 *.sqlite3
 *.db
 
-# ── Environment & Secrets ────────────────────────────────────────────────────
-!.env.example
+# ── Environment variables & secrets (NEVER commit!) ──────────────────────────
+.env
+.env.*
 *.env
 *.env.local
+!.env.example
+*.pem
+*.key
+*.crt
+*api*key*.txt
 
-# ── Logs ─────────────────────────────────────────────────────────────────────
+# ── Logs & temp files ────────────────────────────────────────────────────────
 *.log
+*.tmp
+*.bak
+*.pid
 
-# ── OS Generated Files ───────────────────────────────────────────────────────
+# ── OS generated files ───────────────────────────────────────────────────────
 .DS_Store
 .DS_Store?
 ._*
@@ -75,7 +87,8 @@ Thumbs.db
 [Dd]esktop.ini
 $RECYCLE.BIN/
 
-# ── IDEs & Text Editors ──────────────────────────────────────────────────────
+# ── IDEs & editors ───────────────────────────────────────────────────────────
+.vscode/
 .idea/
 *.swp
 *.swo
@@ -83,18 +96,9 @@ $RECYCLE.BIN/
 *.sublime-workspace
 *.sublime-project
 
-# ── Cloud Sync Conflicts & Duplicates (OneDrive / Google Drive) ──────────────
+# ── Cloud sync conflict duplicates ───────────────────────────────────────────
 * (1).*
 * (2).*
 * (3).*
-* (4).*
-* (5).*
-* (1)
-* (2)
-* (3)
-* (4)
-* (5)
 * - Copy.*
-* - Copy
 * (Conflict*).*
-.vscode/

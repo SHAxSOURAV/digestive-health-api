@@ -1,0 +1,56 @@
+# ── Version control & CI ─────────────────────────────────────────────────────
+.git/
+.gitignore
+.gitattributes
+.github/
+
+# ── Secrets & local environment files (NEVER bake into image!) ───────────────
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.crt
+*api*key*.txt
+
+# ── Python caches & virtual environments ─────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.conda/
+build/
+dist/
+*.egg-info/
+
+# ── Tests, coverage & linters ────────────────────────────────────────────────
+tests/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ── Notebooks, docs & container files ────────────────────────────────────────
+*.ipynb
+.ipynb_checkpoints/
+README.md
+LICENSE
+Dockerfile
+docker-compose*.yml
+.dockerignore
+Procfile
+requirements-dev.txt
+
+# ── IDEs, logs & OS artifacts ────────────────────────────────────────────────
+.vscode/
+.idea/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
